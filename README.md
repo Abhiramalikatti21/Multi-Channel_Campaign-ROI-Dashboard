@@ -5,7 +5,6 @@
 [![Chart.js](https://img.shields.io/badge/Chart.js-4.4-red?style=flat-square&logo=chartdotjs)](https://www.chartjs.org/)
 [![MIT License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-🔗 **Live Dashboard:** [https://girishshenoy16.github.io/marketing-campaign-performance-dashboard/](https://girishshenoy16.github.io/marketing-campaign-performance-dashboard/)
 
 ---
 
